@@ -447,3 +447,9 @@ replace (
 	k8s.io/sample-cli-plugin => github.com/openshift/kubernetes/staging/src/k8s.io/sample-cli-plugin v0.0.0-20251017123720-96593f323733
 	k8s.io/sample-controller => github.com/openshift/kubernetes/staging/src/k8s.io/sample-controller v0.0.0-20251017123720-96593f323733
 )
+
+// TEMPORARY: Use openshift/api#3253 (release-4.21 operator Ingress v1 API
+// with the GatewayAPIManagementMode feature gate) until it merges. Remove
+// this replace and bump github.com/openshift/api to the merged release-4.21
+// revision before merging.
+replace github.com/openshift/api => github.com/gcs278/api v0.0.0-20261220004037-0b39993bf380
